@@ -129,3 +129,4 @@
 {"action": "log", "date": "2026-11-30", "changes": {"logged_food": {"from": "", "to": "no"}, "learning_consumed": {"from": "", "to": "no"}, "workout": {"from": "", "to": "yes"}}, "source": "whoop+manual", "ts": "2026-12-01T11:00:12.379154+00:00"}
 {"action": "log", "date": "2026-11-30", "changes": {}, "source": "whoop+manual", "ts": "2026-12-01T12:00:14.978475+00:00"}
 {"action": "log", "date": "2026-12-01", "changes": {"logged_food": {"from": "", "to": "no"}, "learning_consumed": {"from": "", "to": "no"}, "workout": {"from": "", "to": "yes"}}, "source": "whoop+manual", "ts": "2026-12-02T11:00:14.027026+00:00"}
+{"action": "log", "date": "2026-12-01", "changes": {}, "source": "whoop+manual", "ts": "2026-12-02T12:00:40.976093+00:00"}
