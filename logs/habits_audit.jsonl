@@ -138,3 +138,4 @@
 {"action": "log", "date": "2026-12-05", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-08T22:36:55.293162+00:00"}
 {"action": "log", "date": "2026-12-06", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-08T22:36:56.056843+00:00"}
 {"action": "log", "date": "2026-12-07", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-08T22:36:56.484694+00:00"}
+{"action": "log", "date": "2026-12-08", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-09T11:00:13.309768+00:00"}
