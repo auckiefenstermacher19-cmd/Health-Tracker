@@ -146,3 +146,5 @@
 {"action": "log", "date": "2026-12-10", "changes": {}, "source": "whoop+manual", "ts": "2026-12-11T12:00:13.944131+00:00"}
 {"action": "log", "date": "2026-12-11", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-12T11:00:12.274408+00:00"}
 {"action": "log", "date": "2026-12-11", "changes": {}, "source": "whoop+manual", "ts": "2026-12-12T12:00:13.354903+00:00"}
+{"action": "log", "date": "2026-12-12", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-14T20:01:06.195423+00:00"}
+{"action": "log", "date": "2026-12-13", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-14T20:01:07.438152+00:00"}
