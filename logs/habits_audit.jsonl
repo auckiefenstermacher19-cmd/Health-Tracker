@@ -150,3 +150,4 @@
 {"action": "log", "date": "2026-12-13", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-14T20:01:07.438152+00:00"}
 {"action": "log", "date": "2026-12-14", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-15T22:13:32.207784+00:00"}
 {"action": "log", "date": "2026-12-15", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-16T11:00:22.480113+00:00"}
+{"action": "log", "date": "2026-12-15", "changes": {}, "source": "whoop+manual", "ts": "2026-12-16T12:00:14.647618+00:00"}
