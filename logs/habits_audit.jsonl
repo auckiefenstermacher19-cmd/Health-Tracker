@@ -151,3 +151,8 @@
 {"action": "log", "date": "2026-12-14", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-15T22:13:32.207784+00:00"}
 {"action": "log", "date": "2026-12-15", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-16T11:00:22.480113+00:00"}
 {"action": "log", "date": "2026-12-15", "changes": {}, "source": "whoop+manual", "ts": "2026-12-16T12:00:14.647618+00:00"}
+{"action": "log", "date": "2026-12-16", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-21T12:00:38.949738+00:00"}
+{"action": "log", "date": "2026-12-17", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-21T12:00:39.642734+00:00"}
+{"action": "log", "date": "2026-12-18", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-21T12:00:40.218095+00:00"}
+{"action": "log", "date": "2026-12-19", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-21T12:00:40.871230+00:00"}
+{"action": "log", "date": "2026-12-20", "changes": {"learning_consumed": {"from": "", "to": "no"}}, "source": "whoop+manual", "ts": "2026-12-21T12:00:41.542231+00:00"}
